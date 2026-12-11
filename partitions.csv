@@ -1,0 +1,9 @@
+# ft817pp 4MB Flash Partition Table (Seeed Studio XIAO ESP32-C3)
+# 方案 A: 不可变 factory 独立 BLE 救砖 Bootloader + 双区 ota_0/ota_1 + 原生自动回滚
+# Name,   Type, SubType,  Offset,   Size,     Flags
+nvs,      data, nvs,      0x9000,   0x5000,
+otadata,  data, ota,      0xe000,   0x2000,
+factory,  app,  factory,  0x10000,  0xE0000,
+ota_0,    app,  ota_0,    0xF0000,  0x180000,
+ota_1,    app,  ota_1,    0x270000, 0x180000,
+coredump, data, coredump, 0x3F0000, 0x10000,

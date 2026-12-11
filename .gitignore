@@ -1,0 +1,26 @@
+# Editor history and local settings
+.DS_Store
+.history/
+
+# Build output and caches
+/.pio/
+__pycache__/
+/tools/ft817pp_bridge/ft817pp_bridge
+/tools/ft817pp_ota/ft817pp_ota
+
+# Local measurements and legacy ESP32-S3 reference material
+/outputs/
+/Freq_C1_19700101_060559.csv
+/freqshift.png
+/doc/
+
+# KiCad local files, schematic drafts and generated exports
+*.lck
+/hardware/**/*.kicad_prl
+/hardware/**/*.orig
+/hardware/**/*.rej
+/hardware/ver2.kicad_sch
+/hardware/kicad/ft817pp.net
+/hardware/kicad/ft817pp_bom.csv
+/hardware/kicad/ft817pp_pcb.pdf
+/hardware/kicad/ft817pp_schematic.pdf

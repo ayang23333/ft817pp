@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ft817pp")(type "KiCad")(uri "${KIPRJMOD}/ft817pp.pretty")(options "")(descr "Local ft817pp footprints"))
+)

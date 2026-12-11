@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ft817pp")(type "KiCad")(uri "${KIPRJMOD}/ft817pp.kicad_sym")(options "")(descr "Local ft817pp symbols"))
+  (lib (name "ft817pp_bt1026c")(type "KiCad")(uri "${KIPRJMOD}/ft817pp_bt1026c.kicad_sym")(options "")(descr "BT1026C concept symbols"))
+)
